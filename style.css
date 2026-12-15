@@ -1,0 +1,286 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+
+/* NAVIGATION */
+
+header {
+    background-color: #080808;
+    padding: 25px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #aaa;
+}
+
+
+/* HOME BANNER */
+
+.hero {
+    height: 85vh;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)),
+    url("images/banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 55px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    border: 2px solid white;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+    color: black;
+}
+
+
+/* INTRODUCTION */
+
+.intro {
+    text-align: center;
+    padding: 80px 15%;
+}
+
+.intro h2 {
+    font-size: 28px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.intro p {
+    color: #bbb;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+
+/* GALLERY SECTIONS */
+
+.gallery-section {
+    padding: 70px 7%;
+    text-align: center;
+    background-color: #181818;
+}
+
+.gallery-section h2 {
+    font-size: 32px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #aaa;
+    margin-bottom: 40px;
+}
+
+
+/* PHOTO GRID */
+
+.gallery {
+    display: grid;
+
+    grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform 0.4s;
+}
+
+.gallery a {
+    overflow: hidden;
+    display: block;
+}
+
+.gallery img:hover {
+    transform: scale(1.06);
+}
+
+
+/* ABOUT SECTION */
+
+.about {
+    padding: 90px 20%;
+    text-align: center;
+    background-color: #101010;
+}
+
+.about h2 {
+    font-size: 30px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    color: #bbb;
+    line-height: 2;
+    font-size: 17px;
+}
+
+
+/* CONTACT SECTION */
+
+.contact {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: #202020;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+}
+
+.contact p {
+    margin-bottom: 30px;
+    color: #bbb;
+}
+
+.social {
+    margin-top: 40px;
+}
+
+.social a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+
+.social a:hover {
+    color: #999;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #080808;
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    font-size: 13px;
+}
+
+
+/* MOBILE PHONE SETTINGS */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .about {
+        padding: 60px 10%;
+    }
+
+    .intro {
+        padding: 60px 10%;
+    }
+
+}
+.hero {
+    height: 100vh;
+    width: 100%;
+
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url("me.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
